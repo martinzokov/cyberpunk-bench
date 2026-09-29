@@ -61,6 +61,30 @@ const GradeShader = {
   `,
 };
 
+// Half-float targets overflow to Inf/NaN on some GPUs, and bloom then smears a
+// single bad pixel across the whole frame. Scrub and cap the HDR signal first.
+const SanitizeShader = {
+  name: 'CyberSanitize',
+  uniforms: { tDiffuse: { value: null } },
+  vertexShader: /* glsl */ `
+    varying vec2 vUv;
+    void main() {
+      vUv = uv;
+      gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+    }
+  `,
+  fragmentShader: /* glsl */ `
+    uniform sampler2D tDiffuse;
+    varying vec2 vUv;
+    void main() {
+      vec3 c = texture2D(tDiffuse, vUv).rgb;
+      bvec3 bad = bvec3(isnan(c.r) || isinf(c.r), isnan(c.g) || isinf(c.g), isnan(c.b) || isinf(c.b));
+      c = mix(min(max(c, 0.0), 48.0), vec3(0.0), vec3(bad));
+      gl_FragColor = vec4(c, 1.0);
+    }
+  `,
+};
+
 export function createPost(renderer, scene, camera, size, pixelRatio) {
   const target = new THREE.WebGLRenderTarget(size.x, size.y, {
     type: THREE.HalfFloatType,
@@ -71,6 +95,7 @@ export function createPost(renderer, scene, camera, size, pixelRatio) {
   composer.setSize(size.x, size.y);
 
   composer.addPass(new RenderPass(scene, camera));
+  composer.addPass(new ShaderPass(SanitizeShader));
 
   const bloom = new UnrealBloomPass(new THREE.Vector2(size.x, size.y), 0.42, 0.5, 1.15);
   composer.addPass(bloom);
