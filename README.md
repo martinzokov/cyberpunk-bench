@@ -15,6 +15,7 @@ The exact prompt every model receives will live in [`PROMPT.md`](PROMPT.md), wor
 | GPT-6 | Not exposed | 6m 20s | [`apps/gpt-6`](apps/gpt-6) |
 | GPT-6 Sol | Medium | 11m | [`apps/gpt-6-sol`](apps/gpt-6-sol) |
 | Opus 5.5 | Medium | 12m | [`apps/opus-5.5`](apps/opus-5.5) |
+| Sonnet 5.5 | Medium | 18m | [`apps/sonnet-5.5`](apps/sonnet-5.5) |
 
 
 **GPT-6** builds Sector 09: a flooded city canyon beneath the Helios corporate communications ring. Procedural window textures cover the surrounding towers, neon signs light the waterfront, and planar reflections mirror the city in its canal. An elevated maglev, flying traffic, falling rain and a rotating relay animate the scene, with bloom and an orbitable cinematic camera. The runtime did not expose the reasoning setting for this run.
@@ -22,6 +23,8 @@ The exact prompt every model receives will live in [`PROMPT.md`](PROMPT.md), wor
 **GPT-6 Sol** builds Noctis, District 07: a dense neon city canyon ruled by the Helix arcology and its glowing surveillance eye. Lit facades, holographic advertisements, elevated transit, flying traffic and falling rain fill the street-level view, with bloom and a camera that can orbit or tour automatically.
 
 **Opus 5.5** builds Neo-Kairos, 2089: a rain-soaked megacity around the stepped black arcology of VANTA-SHIGURE, whose giant holographic eye hovers in front of the tower and stares back at the camera. Every building is one instance of a unit box with its windows, shopfronts, neon trims and crown lights drawn in a single fragment shader. Canvas-drawn ads and kanji blade signs, flying traffic, sweeping searchlights, lightning in underlit smog and a planar-reflected wet street grid sit on top, finished with bloom, chromatic fringing and grain.
+
+**Sonnet 5.5** builds Kessler City, Sector 12: a rain-soaked neon avenue that runs like a canyon to the stepped black Halcyon-Voss arcology, crowned with racing halo rings and a red beam that pierces the cloud deck beneath its slogan, "Tomorrow, owned." Buildings are instanced boxes whose windows, shopfronts, neon trims and data pulses are drawn procedurally in GLSL. Animated ad screens, neon blade signs, maglev trains on viaducts, an ad blimp, patrol drones, flying traffic, umbrella crowds and a planar-reflected wet street with rain ripples sit under lightning-lit smog, finished with bloom, chromatic aberration and grain, and a corporate-dystopia news ticker.
 
 Every model runs at the highest reasoning setting it offers, so the times are comparable as "best effort", not as like-for-like compute. Time to build is wall-clock from the brief to a working app.
 

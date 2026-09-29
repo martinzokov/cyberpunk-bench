@@ -9,7 +9,8 @@
       "!apps/playground/public/models",
       "!apps/opus-5.5",
       "!apps/gpt-6",
-      "!apps/gpt-6-sol"
+      "!apps/gpt-6-sol",
+      "!apps/sonnet-5.5"
     ]
   }
 }

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07030f" />
+    <title>KESSLER CITY — Sector 12</title>
+  </head>
+  <body>
+    <canvas id="scene" aria-label="Interactive 3D cyberpunk city at night"></canvas>
+
+    <div id="hud">
+      <header class="title">
+        <p class="eyebrow">Kessler City · Sector 12 · Lowtown</p>
+        <h1>KESSLER<span>·</span>CITY</h1>
+        <p class="sub">2087 &nbsp;/&nbsp; 03:47 &nbsp;/&nbsp; acid rain <b>94%</b></p>
+      </header>
+
+      <aside class="panel controls" aria-label="Controls">
+        <p><kbd>Drag</kbd> orbit <kbd>Scroll</kbd> zoom <kbd>Right-drag</kbd> pan</p>
+        <p><kbd>T</kbd> auto camera <kbd>R</kbd> rain <kbd>H</kbd> hide interface</p>
+        <button id="tour" type="button" aria-pressed="true">Auto camera: on</button>
+      </aside>
+
+      <aside class="panel stats" aria-live="off">
+        <p><span id="fps">--</span> fps</p>
+        <p class="dim">surveillance uptime 100%</p>
+      </aside>
+
+      <footer class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>HALCYON-VOSS Q3 PROFITS UP 212% AS WATER SUBSCRIPTIONS PASS 9 BILLION</span>
+          <span>COUNCIL VOTES 9–0 TO PRIVATIZE RAINFALL</span>
+          <span>CURFEW IN EFFECT SECTORS 09–14 — COMPLIANCE IS A PLEASURE</span>
+          <span>UNDERCITY OUTAGE: 40,000 RESIDENTS TEMPORARILY UNRECORDED</span>
+          <span>YOU ARE BEING WATCHED FOR YOUR OWN SAFETY</span>
+          <span>NEW: SYNTHLIFE™ MEMORIES, NOW WITH ADS YOU CANNOT REMEMBER</span>
+          <span>HALCYON-VOSS Q3 PROFITS UP 212% AS WATER SUBSCRIPTIONS PASS 9 BILLION</span>
+          <span>COUNCIL VOTES 9–0 TO PRIVATIZE RAINFALL</span>
+          <span>CURFEW IN EFFECT SECTORS 09–14 — COMPLIANCE IS A PLEASURE</span>
+          <span>UNDERCITY OUTAGE: 40,000 RESIDENTS TEMPORARILY UNRECORDED</span>
+          <span>YOU ARE BEING WATCHED FOR YOUR OWN SAFETY</span>
+          <span>NEW: SYNTHLIFE™ MEMORIES, NOW WITH ADS YOU CANNOT REMEMBER</span>
+        </div>
+      </footer>
+    </div>
+
+    <div id="boot" role="status">
+      <div class="boot-inner">
+        <p class="boot-title">KESSLER-12</p>
+        <p class="boot-line" id="boot-line">establishing uplink…</p>
+        <div class="boot-bar"><i></i></div>
+      </div>
+    </div>
+
+    <noscript>This scene needs JavaScript and WebGL.</noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

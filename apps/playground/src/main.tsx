@@ -83,6 +83,18 @@ const modelOptions: readonly ModelOption[] = [
     controls:
       "Drag to orbit, scroll to zoom, right-drag to pan; buttons toggle the auto tour and rain or reset the view.",
   },
+  {
+    label: "Sonnet 5.5",
+    value: "sonnet-5.5",
+    provider: "anthropic",
+    effort: "Medium",
+    effortDetail: "Thinking effort: medium",
+    duration: "18m",
+    summary:
+      "Kessler City, Sector 12: a rain-soaked neon avenue ending at the stepped black Halcyon-Voss arcology, with a halo, a beam through the clouds, ad blimps, patrol drones, maglev trains and a wet reflective street.",
+    controls:
+      "Drag to orbit, scroll to zoom, right-drag to pan; T toggles the auto camera, R the rain and H the interface.",
+  },
 ];
 
 const defaultModel: ModelName = modelOptions[0]?.value ?? "";
