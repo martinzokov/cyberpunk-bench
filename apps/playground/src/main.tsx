@@ -95,6 +95,56 @@ const modelOptions: readonly ModelOption[] = [
     controls:
       "Drag to orbit, scroll to zoom, right-drag to pan; T toggles the auto camera, R the rain and H the interface.",
   },
+  {
+    label: "Haiku 5.5",
+    value: "haiku-5.5",
+    provider: "anthropic",
+    effort: "Not exposed",
+    effortDetail:
+      "Run through claude -p with no effort setting passed; the CLI default applied.",
+    duration: "6m 38s",
+    summary:
+      "Neo-Veridian, Orbital Corporate Zone 07: a seeded block grid of neon-signed towers around the tiered Nexus tower and its searchlights, with wet streets, rain, ground and air traffic, holographic ads and orbital rings, under bloom and film grain.",
+    controls:
+      "A cinematic auto-tour drives the camera from street level to an overview; move the mouse for slight parallax.",
+  },
+  {
+    label: "GPT-6.1 Sol",
+    value: "gpt-6.1-sol",
+    provider: "openai",
+    effort: "Medium",
+    effortDetail: "Reasoning effort: medium",
+    duration: "3m 48s",
+    summary:
+      "Nocturne, Sector 09: a neon corporate city in acid rain with wet-road reflections, flying traffic, an atmospheric readout panel and an orbitable cinematic camera.",
+    controls:
+      "Drag to orbit, scroll to zoom; buttons toggle the cinematic camera and rain or reset the view.",
+  },
+  {
+    label: "GPT-6.1 Terra",
+    value: "gpt-6.1-terra",
+    provider: "openai",
+    effort: "Not exposed",
+    effortDetail:
+      "The subagent runtime did not expose the reasoning setting for this submission.",
+    duration: "1m 22s",
+    summary:
+      "Neon District, Sector 07: a rainy corporate avenue with a procedural skyline, neon billboards, a hovering vehicle and an orbitable camera.",
+    controls:
+      "Drag to orbit and scroll to zoom; the camera rotates automatically.",
+  },
+  {
+    label: "GPT-6.3 Astra",
+    value: "gpt-6.3-astra",
+    provider: "openai",
+    effort: "XHigh",
+    effortDetail: "Reasoning effort: xhigh",
+    duration: "19m 24s",
+    summary:
+      "District 09 — Neon Rain: a rain-soaked neon street junction between corporate skyscrapers, with animated trains, surveillance drones and reflective pavement.",
+    controls:
+      "Drag to look, WASD to move within the junction, scroll to zoom; M toggles ambient sound.",
+  },
 ];
 
 const defaultModel: ModelName = modelOptions[0]?.value ?? "";

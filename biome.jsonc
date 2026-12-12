@@ -10,7 +10,11 @@
       "!apps/opus-5.5",
       "!apps/gpt-6",
       "!apps/gpt-6-sol",
-      "!apps/sonnet-5.5"
+      "!apps/sonnet-5.5",
+      "!apps/haiku-5.5",
+      "!apps/gpt-6.1-sol",
+      "!apps/gpt-6.1-terra",
+      "!apps/gpt-6.3-astra"
     ]
   }
 }
